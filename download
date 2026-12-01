@@ -1,0 +1,5 @@
+students
+students.exe
+*.o
+.vscode/
+.DS_Store
